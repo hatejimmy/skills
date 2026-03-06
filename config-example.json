@@ -1,0 +1,33 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://open.bigmodel.cn/api/anthropic",
+    "ANTHROPIC_AUTH_TOKEN": "your-auth-token-here",
+    "API_TIMEOUT_MS": "3000000",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1
+  },
+  "custom-model": {
+    "name": "GLM-4.7",
+    "endpoint": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+    "api_key": "your-api-key-here",
+    "model_type": "code"
+  },
+  "jira": {
+    "comment": "Choose the appropriate configuration based on your Jira deployment",
+
+    "_cloud_example": {
+      "deploymentType": "cloud",
+      "baseUrl": "https://your-domain.atlassian.net",
+      "email": "your-email@company.com",
+      "apiToken": "your-jira-api-token-here",
+      "apiVersion": "3"
+    },
+
+    "_data_center_example": {
+      "deploymentType": "dataCenter",
+      "baseUrl": "https://jira.your-company.com",
+      "username": "your-username",
+      "password": "your-password-or-pat",
+      "apiVersion": "2"
+    }
+  }
+}
